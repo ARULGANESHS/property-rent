@@ -1,0 +1,987 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102a43">
+<title>Commercial Property for Rent | Seetharaman K</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --navy: #102a43;
+  --blue: #176b87;
+  --light: #f4f8fa;
+  --text: #263746;
+  --muted: #657785;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, "Noto Sans Tamil", sans-serif;
+  color: var(--text);
+  background: var(--light);
+  line-height: 1.7;
+}
+
+body.tamil {
+  font-family: "Noto Sans Tamil", sans-serif;
+  line-height: 1.9;
+  letter-spacing: normal;
+  word-spacing: normal;
+}
+
+.container {
+  width: 90%;
+  max-width: 1150px;
+  margin: auto;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* HEADER */
+
+header {
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 12px #00000010;
+}
+
+nav {
+  min-height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.logo {
+  font-size: 21px;
+  font-weight: 800;
+  color: var(--navy);
+}
+
+.logo small {
+  display: block;
+  font-size: 11px;
+  color: var(--muted);
+  letter-spacing: 2px;
+}
+
+.navlinks {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  font-size: 14px;
+}
+
+.navlinks a:hover {
+  color: var(--blue);
+}
+
+.lang-btn {
+  padding: 9px 15px;
+  border: 1px solid var(--blue);
+  background: white;
+  color: var(--blue);
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* LANGUAGE */
+
+.ta {
+  display: none;
+}
+
+body.tamil .en {
+  display: none !important;
+}
+
+body.tamil .ta {
+  display: inline;
+}
+
+body.tamil p.ta,
+body.tamil h1.ta,
+body.tamil h2.ta {
+  display: block;
+  line-height: 1.95;
+}
+
+/* HERO */
+
+.hero {
+  background:
+    linear-gradient(100deg, #091f36ed, #102a4370),
+    url("images/building-front.jpeg") center/cover;
+  color: white;
+  padding: 110px 0;
+}
+
+.hero h1 {
+  font-size: clamp(32px, 5vw, 55px);
+  line-height: 1.2;
+  max-width: 800px;
+  margin: 15px 0;
+}
+
+.hero p {
+  max-width: 720px;
+  color: #e2edf3;
+  font-size: 17px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--blue);
+  color: white;
+  padding: 13px 22px;
+  border-radius: 7px;
+  margin-top: 22px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: #10546b;
+}
+
+/* PROPERTY HIGHLIGHTS */
+
+.highlights {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background: white;
+  margin-top: -25px;
+  position: relative;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px #00000010;
+  overflow: hidden;
+}
+
+.highlight {
+  padding: 23px;
+  text-align: center;
+}
+
+.highlight strong {
+  display: block;
+  font-size: 23px;
+  color: var(--navy);
+}
+
+.highlight span {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+  padding: 75px 0;
+}
+
+.section-title {
+  margin-bottom: 35px;
+}
+
+.section-title h2 {
+  font-size: 34px;
+  color: var(--navy);
+  margin-bottom: 8px;
+}
+
+.section-title p {
+  color: var(--muted);
+}
+
+/* PROPERTY DETAILS */
+
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.about img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.about h2 {
+  color: var(--navy);
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.features div::before {
+  content: "✓ ";
+  color: #13816b;
+  font-weight: bold;
+}
+
+/* FACILITIES AND USES */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #e1e8ed;
+  border-radius: 12px;
+  padding: 25px;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px #00000010;
+}
+
+.card .icon {
+  font-size: 30px;
+}
+
+.card h3 {
+  color: var(--navy);
+  margin: 10px 0;
+  font-size: 19px;
+}
+
+.card p {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* GALLERY */
+
+.gallery {
+  background: white;
+}
+
+.photos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.photo {
+  background: white;
+  border: 1px solid #e1e8ed;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.photo img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  display: block;
+}
+
+.photo div {
+  padding: 15px;
+}
+
+.photo h3 {
+  color: var(--navy);
+  font-size: 17px;
+}
+
+.photo p {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* RENTAL PRICE */
+
+.rent-box {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.price-card {
+  background: white;
+  border: 1px solid #dce5eb;
+  border-radius: 12px;
+  padding: 30px;
+}
+
+.price-card h3 {
+  color: var(--muted);
+}
+
+.price {
+  font-size: 35px;
+  font-weight: 800;
+  color: var(--navy);
+}
+
+.negotiable {
+  display: inline-block;
+  background: #d9eee8;
+  color: #12634f;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+/* CONTACT */
+
+.contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.contact-box {
+  background: white;
+  border: 1px solid #e1e8ed;
+  border-radius: 12px;
+  padding: 28px;
+}
+
+.contact-box h3 {
+  color: var(--navy);
+  margin-bottom: 20px;
+}
+
+.contact-item {
+  margin-bottom: 18px;
+}
+
+.contact-item strong {
+  display: block;
+  color: var(--navy);
+}
+
+.contact-item span {
+  color: var(--muted);
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 12px;
+  margin: 7px 0 15px;
+  border: 1px solid #d5dfe6;
+  border-radius: 7px;
+  font: inherit;
+}
+
+textarea {
+  height: 100px;
+}
+
+button.submit {
+  background: #176b87;
+  color: white;
+  border: none;
+  padding: 14px;
+  width: 100%;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* WHATSAPP */
+
+.whatsapp {
+  position: fixed;
+  bottom: 22px;
+  right: 22px;
+  background: #25d366;
+  color: white;
+  padding: 14px 20px;
+  border-radius: 50px;
+  font-weight: bold;
+  box-shadow: 0 5px 15px #00000030;
+  z-index: 99;
+}
+
+/* FOOTER */
+
+footer {
+  background: #091d2d;
+  color: white;
+  padding: 30px 0;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width: 800px) {
+  .navlinks {
+    gap: 10px;
+  }
+
+  .navlinks a {
+    display: none;
+  }
+
+  .highlights {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .about,
+  .contact {
+    grid-template-columns: 1fr;
+  }
+
+  .cards,
+  .photos {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media(max-width: 550px) {
+  .container {
+    width: 92%;
+  }
+
+  .hero {
+    padding: 75px 0;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .cards,
+  .photos,
+  .rent-box {
+    grid-template-columns: 1fr;
+  }
+
+  .highlight {
+    padding: 15px 8px;
+  }
+
+  .highlight strong {
+    font-size: 19px;
+  }
+
+  .section-title h2 {
+    font-size: 27px;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+<nav class="container">
+
+<div class="logo">
+SEETHARAMAN K
+<small>PROPERTY FOR RENT</small>
+</div>
+
+<div class="navlinks">
+<a href="#property">Property</a>
+<a href="#uses">Suitable Uses</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+
+<button class="lang-btn" onclick="toggleLanguage()" id="languageButton">
+தமிழ்
+</button>
+</div>
+
+</nav>
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+<div class="container">
+
+<h1 class="en">
+A Spacious Commercial Property Available for Rent
+</h1>
+
+<h1 class="ta">
+வாடகைக்கு விசாலமான வணிகக் கட்டிடம் கிடைக்கும்
+</h1>
+
+<p class="en">
+Approximately 2,000 sq. ft. property with a large room,
+hall with stage, office room, separate restrooms,
+first-floor rooms and terrace facilities.
+</p>
+
+<p class="ta">
+சுமார் 2,000 சதுர அடி பரப்பளவில் பெரிய அறை,
+மேடையுடன் கூடிய ஹால், அலுவலக அறை,
+தனித்தனி கழிப்பறைகள் மற்றும் கூடுதல் வசதிகள்.
+</p>
+
+<a href="#contact" class="btn en">Contact Owner →</a>
+<a href="#contact" class="btn ta">உரிமையாளரைத் தொடர்புகொள்ள →</a>
+
+</div>
+</section>
+
+<!-- HIGHLIGHTS -->
+
+<div class="container">
+<div class="highlights">
+
+<div class="highlight">
+<strong>2,000 Sq.ft</strong>
+<span class="en">Property Area</span>
+<span class="ta">கட்டிடப் பரப்பளவு</span>
+</div>
+
+<div class="highlight">
+<strong>₹60,000</strong>
+<span class="en">Monthly Rent</span>
+<span class="ta">மாத வாடகை</span>
+</div>
+
+<div class="highlight">
+<strong>₹5,00,000</strong>
+<span class="en">Security Deposit</span>
+<span class="ta">பாதுகாப்பு முன்பணம்</span>
+</div>
+
+<div class="highlight">
+<strong>2 Restrooms</strong>
+<span class="en">Men & Women</span>
+<span class="ta">ஆண்கள் மற்றும் பெண்கள்</span>
+</div>
+
+</div>
+</div>
+
+<!-- PROPERTY DETAILS -->
+
+<section id="property">
+<div class="container about">
+
+<img src="images/building-front.jpeg" alt="Property front view">
+
+<div>
+
+<h2 class="en">About the Property</h2>
+<h2 class="ta">கட்டிட விவரங்கள்</h2>
+
+<p class="en">
+The property was previously used by F Square Food Street.
+It offers spacious indoor areas and multiple facilities
+suitable for different commercial requirements.
+</p>
+
+<p class="ta">
+இந்தக் கட்டிடம் முன்பு F Square Food Street நிறுவனத்தால்
+பயன்படுத்தப்பட்டது. பல்வேறு வணிகத் தேவைகளுக்கு ஏற்ற
+விசாலமான இடவசதிகளைக் கொண்டுள்ளது.
+</p>
+
+<div class="features">
+
+<div class="en">One large room</div>
+<div class="ta">ஒரு பெரிய அறை</div>
+
+<div class="en">Hall with stage</div>
+<div class="ta">மேடையுடன் கூடிய ஹால்</div>
+
+<div class="en">One office room</div>
+<div class="ta">ஒரு அலுவலக அறை</div>
+
+<div class="en">Separate restrooms</div>
+<div class="ta">தனித்தனி கழிப்பறைகள்</div>
+
+<div class="en">First-floor store room</div>
+<div class="ta">முதல் தளத்தில் சரக்கு அறை</div>
+
+<div class="en">One small room</div>
+<div class="ta">ஒரு சிறிய அறை</div>
+
+<div class="en">Terrace water tank</div>
+<div class="ta">மொட்டை மாடி தண்ணீர் தொட்டி</div>
+
+<div class="en">Plumbing zone</div>
+<div class="ta">பிளம்பிங் பகுதி</div>
+
+</div>
+</div>
+</div>
+</section>
+
+<!-- SUITABLE USES -->
+
+<section id="uses" style="background:#edf3f6">
+<div class="container">
+
+<div class="section-title">
+<h2 class="en">Suitable for Multiple Business Uses</h2>
+<h2 class="ta">பலவிதமான வணிகப் பயன்பாடுகளுக்கு ஏற்றது</h2>
+
+<p class="en">
+The property may be suitable for the following activities,
+subject to building suitability and applicable permissions.
+</p>
+
+<p class="ta">
+கட்டிடத்தின் தன்மை மற்றும் தேவையான அனுமதிகளுக்கு உட்பட்டு
+பின்வரும் பயன்பாடுகளுக்கு ஏற்றதாக இருக்கலாம்.
+</p>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<div class="icon">📦</div>
+<h3 class="en">Godown / Storage</h3>
+<h3 class="ta">கிடங்கு / பொருள் சேமிப்பு</h3>
+<p class="en">Storage of stock, packaged goods, wholesale products and inventory.</p>
+<p class="ta">சரக்குகள், பொதி செய்யப்பட்ட பொருட்கள் மற்றும் விற்பனைப் பொருட்களைச் சேமிக்க ஏற்றது.</p>
+</div>
+
+<div class="card">
+<div class="icon">🏢</div>
+<h3 class="en">Office / Administration</h3>
+<h3 class="ta">அலுவலகம் / நிர்வாகம்</h3>
+<p class="en">Corporate offices, administration and back-office operations.</p>
+<p class="ta">நிறுவன அலுவலகம் மற்றும் நிர்வாகப் பணிகளுக்கு ஏற்றது.</p>
+</div>
+
+<div class="card">
+<div class="icon">🛍️</div>
+<h3 class="en">Showroom / Wholesale</h3>
+<h3 class="ta">காட்சியகம் / மொத்த விற்பனை</h3>
+<p class="en">Product display, wholesale sales and distribution activities.</p>
+<p class="ta">பொருட்களைக் காட்சிப்படுத்துதல் மற்றும் மொத்த விற்பனைக்கு ஏற்றது.</p>
+</div>
+
+<div class="card">
+<div class="icon">🧰</div>
+<h3 class="en">Service Centre</h3>
+<h3 class="ta">சேவை மையம்</h3>
+<p class="en">Suitable repair, maintenance and customer service operations.</p>
+<p class="ta">பழுதுபார்ப்பு, பராமரிப்பு மற்றும் வாடிக்கையாளர் சேவைகளுக்கு ஏற்றது.</p>
+</div>
+
+<div class="card">
+<div class="icon">📚</div>
+<h3 class="en">Training / Coaching Centre</h3>
+<h3 class="ta">பயிற்சி / கற்றல் மையம்</h3>
+<p class="en">Training sessions, coaching and learning activities.</p>
+<p class="ta">பயிற்சி வகுப்புகள் மற்றும் கற்றல் செயல்பாடுகளுக்கு ஏற்றது.</p>
+</div>
+
+<div class="card">
+<div class="icon">🏬</div>
+<h3 class="en">Commercial Business</h3>
+<h3 class="ta">வணிகப் பயன்பாடு</h3>
+<p class="en">Other suitable commercial and business activities.</p>
+<p class="ta">பொருத்தமான பிற வணிகச் செயல்பாடுகளுக்கும் ஏற்றது.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- GALLERY -->
+
+<section class="gallery" id="gallery">
+<div class="container">
+
+<div class="section-title">
+<h2 class="en">Property Photo Gallery</h2>
+<h2 class="ta">கட்டிடப் புகைப்படங்கள்</h2>
+<p class="en">Explore the available property spaces.</p>
+<p class="ta">கட்டிடத்தின் பல்வேறு பகுதிகளைக் காணுங்கள்.</p>
+</div>
+
+<div class="photos">
+
+<div class="photo">
+<img src="images/building-front.jpeg" alt="Building front">
+<div>
+<h3 class="en">Building Front</h3>
+<h3 class="ta">கட்டிடத்தின் முன்புறம்</h3>
+</div>
+</div>
+
+<div class="photo">
+<img src="images/main-room.jpeg" alt="Main room">
+<div>
+<h3 class="en">Large Main Room</h3>
+<h3 class="ta">பெரிய பிரதான அறை</h3>
+</div>
+</div>
+
+<div class="photo">
+<img src="images/hall-stage.jpeg" alt="Hall with stage">
+<div>
+<h3 class="en">Hall with Stage</h3>
+<h3 class="ta">மேடையுடன் கூடிய ஹால்</h3>
+</div>
+</div>
+
+<div class="photo">
+<img src="images/first-floor-room.jpeg" alt="First floor room">
+<div>
+<h3 class="en">First Floor Room</h3>
+<h3 class="ta">முதல் தள அறை</h3>
+</div>
+</div>
+
+<div class="photo">
+<img src="images/restroom-area.jpeg" alt="Restrooms">
+<div>
+<h3 class="en">Restroom Facilities</h3>
+<h3 class="ta">கழிப்பறை வசதிகள்</h3>
+</div>
+</div>
+
+<div class="photo">
+<img src="images/terrace-water-tank.webp" alt="Terrace utilities">
+<div>
+<h3 class="en">Terrace Water Tank</h3>
+<h3 class="ta">மொட்டை மாடி வசதிகள்</h3>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- RENT DETAILS -->
+
+<section>
+<div class="container">
+
+<div class="section-title">
+<h2 class="en">Rental Information</h2>
+<h2 class="ta">வாடகை விவரங்கள்</h2>
+</div>
+
+<div class="rent-box">
+
+<div class="price-card">
+<h3 class="en">Monthly Rent</h3>
+<h3 class="ta">மாத வாடகை</h3>
+<div class="price">₹60,000</div>
+<span class="negotiable en">Negotiable</span>
+<span class="negotiable ta">பேச்சுவார்த்தைக்கு உட்பட்டது</span>
+</div>
+
+<div class="price-card">
+<h3 class="en">Security Deposit</h3>
+<h3 class="ta">பாதுகாப்பு முன்பணம்</h3>
+<div class="price">₹5,00,000</div>
+<span class="negotiable en">Negotiable</span>
+<span class="negotiable ta">பேச்சுவார்த்தைக்கு உட்பட்டது</span>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" style="background:#edf3f6">
+<div class="container">
+
+<div class="section-title">
+<h2 class="en">Contact Property Owner</h2>
+<h2 class="ta">கட்டிட உரிமையாளரைத் தொடர்புகொள்ள</h2>
+</div>
+
+<div class="contact">
+
+<div class="contact-box">
+
+<h3 class="en">Owner Details</h3>
+<h3 class="ta">உரிமையாளர் விவரங்கள்</h3>
+
+<div class="contact-item">
+<strong class="en">Owner Name</strong>
+<strong class="ta">உரிமையாளர் பெயர்</strong>
+<span>Seetharaman K</span>
+</div>
+
+<div class="contact-item">
+<strong class="en">Contact Numbers</strong>
+<strong class="ta">தொடர்பு எண்கள்</strong>
+<span>
+<a href="tel:9345284689">9345284689</a><br>
+<a href="tel:9486269124">9486269124</a>
+</span>
+</div>
+
+<div class="contact-item">
+<strong>WhatsApp</strong>
+<span>
+<a href="https://wa.me/919345284689" target="_blank">
+9345284689
+</a>
+</span>
+</div>
+
+<div class="contact-item">
+<strong class="en">Property Address</strong>
+<strong class="ta">கட்டிட முகவரி</strong>
+<span>
+22, Cuddalore Road, TollGate,<br>
+Ariyankuppam, Puducherry – 605007.
+</span>
+</div>
+
+<div class="contact-item">
+<strong class="en">Previous Tenant</strong>
+<strong class="ta">முன்பு பயன்படுத்திய நிறுவனம்</strong>
+<span>F Square Food Street</span>
+</div>
+
+</div>
+
+<div class="contact-box">
+
+<h3 class="en">Send an Enquiry</h3>
+<h3 class="ta">வாடகை விவரங்களுக்கு விசாரிக்கவும்</h3>
+
+<form id="enquiryForm">
+
+<label class="en">Your Name</label>
+<label class="ta">உங்கள் பெயர்</label>
+<input type="text" id="name" required>
+
+<label class="en">Phone Number</label>
+<label class="ta">தொலைபேசி எண்</label>
+<input type="tel" id="phone" required>
+
+<label class="en">Purpose of Rental</label>
+<label class="ta">எதற்காக வாடகைக்கு தேவை?</label>
+
+<select id="purpose">
+<option>Godown / Storage</option>
+<option>Office</option>
+<option>Showroom</option>
+<option>Wholesale Business</option>
+<option>Service Centre</option>
+<option>Training Centre</option>
+<option>Other Commercial Use</option>
+</select>
+
+<label class="en">Message</label>
+<label class="ta">செய்தி</label>
+<textarea id="message"></textarea>
+
+<button class="submit" type="submit">
+Send Enquiry via WhatsApp
+</button>
+
+</form>
+
+</div>
+</div>
+</div>
+</section>
+
+<!-- WHATSAPP BUTTON -->
+
+<a class="whatsapp"
+href="https://wa.me/919345284689"
+target="_blank">
+WhatsApp
+</a>
+
+<!-- FOOTER -->
+
+<footer>
+<div class="container">
+<p>© <span id="year"></span> Seetharaman K</p>
+<p>Commercial Property for Rent | Ariyankuppam, Puducherry</p>
+</div>
+</footer>
+
+<script>
+
+// LANGUAGE SWITCH
+
+function toggleLanguage() {
+  document.body.classList.toggle("tamil");
+
+  const isTamil = document.body.classList.contains("tamil");
+
+  document.documentElement.lang = isTamil ? "ta" : "en";
+
+  document.getElementById("languageButton").textContent =
+    isTamil ? "English" : "தமிழ்";
+}
+
+// CURRENT YEAR
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+// WHATSAPP ENQUIRY FORM
+
+document.getElementById("enquiryForm").addEventListener("submit", function(e) {
+
+  e.preventDefault();
+
+  const name = document.getElementById("name").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const purpose = document.getElementById("purpose").value;
+  const message = document.getElementById("message").value.trim();
+
+  const text =
+    "Rental Property Enquiry\n\n" +
+    "Name: " + name + "\n" +
+    "Phone: " + phone + "\n" +
+    "Purpose: " + purpose + "\n" +
+    "Message: " + message + "\n\n" +
+    "Property: 22, Cuddalore Road, TollGate, Ariyankuppam, Puducherry 605007.";
+
+  const whatsappURL =
+    "https://wa.me/919345284689?text=" + encodeURIComponent(text);
+
+  window.open(whatsappURL, "_blank");
+
+});
+
+</script>
+
+</body>
+</html>
